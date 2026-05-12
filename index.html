@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080706">
+    <meta name="robots" content="noindex, nofollow">
+    <title>A Private Invitation for Katharine</title>
+    <meta
+      name="description"
+      content="A private invitation designed only for Katharine."
+    >
+    <link rel="preload" href="assets/invitation-hero.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="site-header" aria-label="Invitation header">
+      <a class="brand-mark" href="#top" aria-label="Private invitation home">
+        <span>K</span>
+      </a>
+      <nav class="header-actions" aria-label="Invitation actions">
+        <a href="#adventures">Adventures</a>
+        <a href="#accept">Accept</a>
+        <button class="sound-button" type="button" data-sound-toggle>
+          <span class="sound-dot" aria-hidden="true"></span>
+          <span data-sound-label>Sound</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Private Office of Cooper</p>
+          <h1 id="hero-title">A Private Invitation</h1>
+          <p class="hero-subtitle">Designed only for Katharine</p>
+          <p class="hero-text">
+            A small world of speed, music, city lights, laughter, and plans
+            chosen by the guest of honor.
+          </p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#letter">Enter Invitation</a>
+            <a class="button button-quiet" href="#adventures">Choose Adventure</a>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#letter" aria-label="Continue to invitation letter">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="letter-section" id="letter" aria-labelledby="letter-title">
+        <div class="section-shell two-column">
+          <div class="section-kicker">
+            <p>Official Notice</p>
+            <span></span>
+          </div>
+          <article class="letter-panel">
+            <p class="eyebrow">A Very Official Invitation for Katharine</p>
+            <h2 id="letter-title">Dear Katharine, this is not a normal invitation.</h2>
+            <div class="reveal-lines" aria-label="Invitation letter">
+              <p>You are invited to enter a private little world designed only for you.</p>
+              <p>This invitation includes go-karting, football, swimming, KTV, coffee, city walks, photos, live music, a little tipsy moment in a bar, and every random adventure we can imagine together.</p>
+              <p>The date is chosen by you. The location is chosen by you.</p>
+              <p>The guest of honor is you. The host is me.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mood-section" aria-labelledby="mood-title">
+        <div class="section-shell">
+          <p class="eyebrow">The Brief</p>
+          <h2 id="mood-title">Not a boring plan. Not just coffee.</h2>
+          <p class="wide-copy">
+            This is a small adventure with options, music, laughter, a little
+            competition, and maybe a few unforgettable moments.
+          </p>
+        </div>
+      </section>
+
+      <section class="adventure-section" id="adventures" aria-labelledby="adventure-title">
+        <div class="section-shell">
+          <div class="section-heading-row">
+            <div>
+              <p class="eyebrow">Choose The Scene</p>
+              <h2 id="adventure-title">Your adventure menu</h2>
+            </div>
+            <p class="heading-note">Pick one, pick many, or let fate behave dramatically.</p>
+          </div>
+
+          <div class="adventure-grid" data-adventure-grid>
+            <button class="adventure-card" type="button" data-choice="Go-karting">
+              <span class="card-index">01</span>
+              <strong>Go-karting</strong>
+              <span>For speed, rivalry, and laughing at the loser.</span>
+            </button>
+            <button class="adventure-card" type="button" data-choice="Football">
+              <span class="card-index">02</span>
+              <strong>Football</strong>
+              <span>For energy, competition, and a very questionable victory speech.</span>
+            </button>
+            <button class="adventure-card" type="button" data-choice="Swimming">
+              <span class="card-index">03</span>
+              <strong>Swimming</strong>
+              <span>For summer air, clear water, and no serious agenda.</span>
+            </button>
+            <button class="adventure-card" type="button" data-choice="KTV">
+              <span class="card-index">04</span>
+              <strong>KTV</strong>
+              <span>For bad singing, good memories, and dramatic chorus moments.</span>
+            </button>
+            <button class="adventure-card" type="button" data-choice="Bar Live Music">
+              <span class="card-index">05</span>
+              <strong>Bar Live Music</strong>
+              <span>For soft lights, live sound, and a little tipsy night.</span>
+            </button>
+            <button class="adventure-card" type="button" data-choice="Surprise Plan">
+              <span class="card-index">06</span>
+              <strong>Surprise Me</strong>
+              <span>For whatever we imagine when the city starts looking interesting.</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule-section" aria-labelledby="schedule-title">
+        <div class="section-shell schedule-layout">
+          <div>
+            <p class="eyebrow">Date Chosen By You</p>
+            <h2 id="schedule-title">Select a time window</h2>
+            <p class="wide-copy">
+              Your calendar has final authority. Cooper only provides the
+              invitation, the plan, and the charm department.
+            </p>
+          </div>
+          <form class="schedule-form" data-schedule-form>
+            <label>
+              <span>Date</span>
+              <input type="date" name="date" data-date-input>
+            </label>
+            <label>
+              <span>Time</span>
+              <input type="time" name="time" data-time-input>
+            </label>
+            <label>
+              <span>Preferred vibe</span>
+              <select name="vibe" data-vibe-input>
+                <option value="Luxury slow evening">Luxury slow evening</option>
+                <option value="High-energy adventure">High-energy adventure</option>
+                <option value="Coffee first, chaos later">Coffee first, chaos later</option>
+                <option value="Live music and city lights">Live music and city lights</option>
+              </select>
+            </label>
+          </form>
+        </div>
+      </section>
+
+      <section class="secret-section" aria-labelledby="secret-title">
+        <div class="section-shell secret-layout">
+          <div>
+            <p class="eyebrow">Private Clause</p>
+            <h2 id="secret-title">There is one hidden line.</h2>
+          </div>
+          <div class="secret-box">
+            <button class="button button-quiet" type="button" data-secret-button>
+              Reveal The Clause
+            </button>
+            <p class="secret-copy" data-secret-copy hidden>
+              Fine print: the best part of the plan is not the place. It is you
+              walking into it.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="accept-section" id="accept" aria-labelledby="accept-title">
+        <div class="section-shell accept-layout">
+          <div class="accept-copy">
+            <p class="eyebrow">Final Decision</p>
+            <h2 id="accept-title">Accept the invitation?</h2>
+            <p class="wide-copy">
+              Selected plans will be prepared with unnecessary seriousness and
+              very necessary attention.
+            </p>
+          </div>
+
+          <div class="accept-panel" data-testid="accept-panel">
+            <dl class="summary-list" aria-label="Invitation summary">
+              <div>
+                <dt>Guest of honor</dt>
+                <dd>Katharine</dd>
+              </div>
+              <div>
+                <dt>Host</dt>
+                <dd>Cooper</dd>
+              </div>
+              <div>
+                <dt>Adventure</dt>
+                <dd data-summary-choice>Awaiting your selection</dd>
+              </div>
+              <div>
+                <dt>Time</dt>
+                <dd data-summary-time>Chosen by you</dd>
+              </div>
+            </dl>
+
+            <div class="accept-actions">
+              <button class="button button-primary" type="button" data-accept-button>
+                Accept Invitation
+              </button>
+              <button class="button button-quiet" type="button" data-charm-button>
+                Maybe I Need More Charm
+              </button>
+            </div>
+
+            <div class="response-output" data-response-output hidden></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>For Katharine, privately prepared by Cooper.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
